@@ -1,0 +1,95 @@
+@font-face {
+    font-family: "fb";
+    src: url(../assets/ferrari-sansbolditalic.otf);
+}
+
+@font-face {
+    font-family: "fbt";
+    src: url(../assets/ferrari-sansregularitalic.otf);
+}
+
+@font-face {
+    font-family: "sf";
+    src: url(../assets/SF-Pro-Text-Bold.otf);
+}
+
+.garage {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 10px 0;
+}
+.car-card {
+    background-image: linear-gradient(to right, #17191d, #1e2025, #25272e, #2d2f36, #35363f);
+    background-size: 250% 250%;
+    animation: move 6s ease infinite alternate;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.car-card:hover {
+    transform: translateY(-10px) scale(0.9);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+    border-bottom: 2px solid #d71111cc;
+    cursor: pointer;
+}
+
+@keyframes move {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 50% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+.car-name {
+    text-align: center;
+    font-family: "fb", sans-serif;
+}
+
+.car-img {
+    width: 490px;
+    height: 200px;
+    object-fit: cover;
+    margin: auto;
+    cursor: pointer;
+}
+
+.car-year {
+    font-family: "fbt", sans-serif;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-family: "fbt", sans-serif;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-family: "fbt", sans-serif;
+    margin-bottom: 20px;
+}
+
+.garage-wrap {
+    padding: 0 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-family: "sf", sans-serif;
+}
+
+.progressbar {
+    font-family: "fb", sans-serif;
+}
